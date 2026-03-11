@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\updatemoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\updatemoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\updatecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\updatecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\createmoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\createmoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\removemoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\moviehandlers\\removemoviecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\updatemoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\updatemoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|solutionrelative:core\\movieapi.domain\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\removecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\removecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\createcategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\handlers\\categoryhandlers\\createcategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\createmoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\createmoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|solutionrelative:core\\movieapi.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\queries\\moviecategories\\getmoviebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\queries\\moviecategories\\getmoviebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\results\\movieresults\\getmoviebyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\results\\movieresults\\getmoviebyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\results\\movieresults\\getmoviequeryresut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\results\\movieresults\\getmoviequeryresut.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\removemoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\moviecommands\\removemoviecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\createcategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\createcategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C011948F-29AA-4BAB-B697-A837B1981189}|Core\\MovieApi.Domain\\MovieApi.Domain.csproj|solutionrelative:core\\movieapi.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\queries\\categoryqueries\\getcategorybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\queries\\categoryqueries\\getcategorybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\results\\categoryresults\\getcategorybyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\results\\categoryresults\\getcategorybyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\results\\categoryresults\\getcategoryqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\results\\categoryresults\\getcategoryqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\updatecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\updatecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\removecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC9AB54-5386-4C20-85AC-067ADCF39A8A}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\cqrsdesignpattern\\commands\\categorycommands\\removecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF5D1-3F8F-43AE-B01E-B30C110BEEDF}|Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\infrastructure\\movieapi.persistence\\context\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF5D1-3F8F-43AE-B01E-B30C110BEEDF}|Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj|solutionrelative:infrastructure\\movieapi.persistence\\context\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBBF5D1-3F8F-43AE-B01E-B30C110BEEDF}|Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj|c:\\users\\aliac\\desktop\\deneme\\movieapi\\infrastructure\\movieapi.persistence\\migrations\\20260310231549_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBBF5D1-3F8F-43AE-B01E-B30C110BEEDF}|Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj|solutionrelative:infrastructure\\movieapi.persistence\\migrations\\20260310231549_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateCategoryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\UpdateCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\UpdateCategoryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\UpdateCategoryCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\UpdateCategoryCommandHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywBMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:31:11.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateMovieCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\UpdateMovieCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\UpdateMovieCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\UpdateMovieCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\UpdateMovieCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:33:36.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateMovieCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\CreateMovieCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\CreateMovieCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\CreateMovieCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\CreateMovieCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:11:53.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RemoveMovieCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\RemoveMovieCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\RemoveMovieCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\RemoveMovieCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\MovieHandlers\\RemoveMovieCommandHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:22:46.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateMovieCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\UpdateMovieCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\UpdateMovieCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\UpdateMovieCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\UpdateMovieCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:02:08.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Movie.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Domain\\Entities\\Movie.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Movie.cs",
+              "RelativeToolTip": "Core\\MovieApi.Domain\\Entities\\Movie.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:01:24.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RemoveCategoryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\RemoveCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\RemoveCategoryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\RemoveCategoryCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\RemoveCategoryCommandHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:18:16.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateCategoryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\CreateCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\CreateCategoryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\CreateCategoryCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Handlers\\CategoryHandlers\\CreateCategoryCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAEwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:07:39.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateMovieCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\CreateMovieCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\CreateMovieCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\CreateMovieCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\CreateMovieCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:01:10.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Core\\MovieApi.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:01:21.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetMovieByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\MovieCategories\\GetMovieByIdQuery.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\MovieCategories\\GetMovieByIdQuery.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\MovieCategories\\GetMovieByIdQuery.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\MovieCategories\\GetMovieByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:04:19.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetMovieByIdQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieByIdQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieByIdQueryResult.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieByIdQueryResult.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieByIdQueryResult.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:03:29.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetMovieQueryResut.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieQueryResut.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieQueryResut.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieQueryResut.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\MovieResults\\GetMovieQueryResut.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:03:11.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RemoveMovieCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\RemoveMovieCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\RemoveMovieCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\RemoveMovieCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\MovieCommands\\RemoveMovieCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:01:53.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateCategoryCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\CreateCategoryCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\CreateCategoryCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\CreateCategoryCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\CreateCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:50:22.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Domain\\Entities\\Review.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Domain\\Entities\\Review.cs",
+              "RelativeToolTip": "Core\\MovieApi.Domain\\Entities\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:01:23.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetCategoryByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\CategoryQueries\\GetCategoryByIdQuery.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\CategoryQueries\\GetCategoryByIdQuery.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\CategoryQueries\\GetCategoryByIdQuery.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Queries\\CategoryQueries\\GetCategoryByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:59:41.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetCategoryByIdQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryByIdQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryByIdQueryResult.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryByIdQueryResult.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryByIdQueryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:54:54.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetCategoryQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryQueryResult.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryQueryResult.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Results\\CategoryResults\\GetCategoryQueryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:53:21.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateCategoryCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\UpdateCategoryCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\UpdateCategoryCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\UpdateCategoryCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\UpdateCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:52:26.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RemoveCategoryCommand.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\RemoveCategoryCommand.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\RemoveCategoryCommand.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\RemoveCategoryCommand.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\CQRSDesignPattern\\Commands\\CategoryCommands\\RemoveCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:50:59.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260310231549_mig1.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Infrastructure\\MovieApi.Persistence\\Migrations\\20260310231549_mig1.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\MovieApi.Persistence\\Migrations\\20260310231549_mig1.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Infrastructure\\MovieApi.Persistence\\Migrations\\20260310231549_mig1.cs",
+              "RelativeToolTip": "Infrastructure\\MovieApi.Persistence\\Migrations\\20260310231549_mig1.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T23:15:50.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MovieContext.cs",
+              "DocumentMoniker": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Infrastructure\\MovieApi.Persistence\\Context\\MovieContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\MovieApi.Persistence\\Context\\MovieContext.cs",
+              "ToolTip": "C:\\Users\\aliac\\Desktop\\Deneme\\MovieAPI\\Infrastructure\\MovieApi.Persistence\\Context\\MovieContext.cs",
+              "RelativeToolTip": "Infrastructure\\MovieApi.Persistence\\Context\\MovieContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwA4AAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T23:00:42.669Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
